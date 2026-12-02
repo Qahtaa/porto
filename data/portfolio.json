@@ -1,0 +1,94 @@
+{
+  "theme": "dojo",
+  "profile": {
+    "name": "QAEDI AHMAD TAQIY",
+    "title": "Pengembang web ",
+    "tagline": "Latihan di dojo, ngoding di bawah tanah, anti arus utama.",
+    "bio": "Saya membangun web ",
+    "location": "Makassar, Indonesia",
+    "photo": "/api/uploads/1794405280688.jpeg"
+  },
+  "paths": [],
+  "manifesto": "Bukan arus utama. Dibuat dengan tangan, dilatih dengan keras.",
+  "stickers": [
+    {
+      "text": "DIY"
+    },
+    {
+      "text": "OSS!"
+    },
+    {
+      "text": "Anti arus"
+    },
+    {
+      "text": "Latihan > hype"
+    },
+    {
+      "text": "武"
+    }
+  ],
+  "skills": [
+    {
+      "name": "JavaScript",
+      "level": 85,
+      "note": "Masih Belajar"
+    },
+    {
+      "name": "React & Next.js",
+      "level": 70,
+      "note": "Masih Belajar"
+    },
+    {
+      "name": "HTML & CSS",
+      "level": 92,
+      "note": "Masih Belajar"
+    }
+  ],
+  "certificates": [
+    {
+      "title": "JUARA 1 OPER TOURNAMENT MUAY THAI SULSE",
+      "issuer": "PENGURUS PROVINSI",
+      "year": "2025",
+      "image": "/api/uploads/1794405742529.png",
+      "url": ""
+    }
+  ],
+  "contacts": {
+    "email": "anda@email.com",
+    "whatsapp": "6281234567890",
+    "linkedin": "",
+    "github": "",
+    "instagram": ""
+  },
+  "testimonials": [
+    {
+      "name": "Budi",
+      "role": "Klien",
+      "text": "Pekerjaannya rapi dan selesai tepat waktu."
+    },
+    {
+      "name": "Sari",
+      "role": "Teman latihan",
+      "text": "Orangnya tekun dan tidak pernah bolos latihan."
+    }
+  ],
+  "cv": {
+    "summary": "Ringkasan profesional singkat tentang Anda.",
+    "experience": [
+      {
+        "role": "Frontend Developer",
+        "company": "Perusahaan A",
+        "period": "2023 – Sekarang",
+        "desc": "Membangun dan merawat antarmuka web."
+      }
+    ],
+    "education": [
+      {
+        "school": "Universitas B",
+        "major": "Teknik Informatika",
+        "period": "2019 – 2023"
+      }
+    ],
+    "file": ""
+  }
+}
